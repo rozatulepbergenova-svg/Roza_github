@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduPortal — Бірыңғай оқу порталы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="8" fill="#0066FF"/>
+            <path d="M8 22V10l8-4 8 4v12l-8 4-8-4z" stroke="#fff" stroke-width="1.5" fill="none"/>
+            <path d="M16 6v20M8 10l8 4 8-4" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="logo__text">EduPortal</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#schedule" class="nav__link">Сабақ кестесі</a>
+        <a href="#assignments" class="nav__link">Тапсырмалар</a>
+        <a href="#tests" class="nav__link">Тесттер</a>
+        <a href="#news" class="nav__link">Жаңалықтар</a>
+        <a href="#materials" class="nav__link">Материалдар</a>
+        <a href="#forum" class="nav__link">Форум</a>
+        <a href="#chat" class="nav__link">Чат</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="btn-text">Кіру</a>
+        <a href="#" class="btn btn--primary btn--sm">Тіркелу</a>
+        <button class="burger" id="burger" aria-label="Мәзірді ашу" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Студенттерге арналған <span class="text-primary">бірыңғай</span> оқу порталы
+          </h1>
+          <p class="hero__desc">
+            Сабақ кестесі, тапсырмалар, тесттер, оқу материалдары және студенттер арасындағы
+            байланыс — барлығы бір жерде. Оқу процесін жеңілдетіңіз.
+          </p>
+          <div class="hero__buttons">
+            <a href="#" class="btn btn--primary">Порталға кіру</a>
+            <a href="#features" class="btn btn--outline">Танысу</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img
+            src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&q=80"
+            alt="Заманауи университет ғимараты"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <div class="features__grid">
+          <article class="feature-card" id="schedule">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Кесте</h3>
+            <p class="feature-card__desc">
+              Сабақ кестесін қараңыз, өзгерістер туралы хабарландырулар алыңыз.
+            </p>
+          </article>
+
+          <article class="feature-card" id="assignments">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Тапсырмалар</h3>
+            <p class="feature-card__desc">
+              Үй тапсырмаларын жүктеңіз, мерзімдерді бақылаңыз және бағаларды көріңіз.
+            </p>
+          </article>
+
+          <article class="feature-card" id="tests">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Тесттер</h3>
+            <p class="feature-card__desc">
+              Онлайн тесттерге қатысыңыз, нәтижелерді лезде қараңыз.
+            </p>
+          </article>
+
+          <article class="feature-card" id="materials">
+            <div class="feature-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Материалдар</h3>
+            <p class="feature-card__desc">
+              Дәрістер, презентациялар және қосымша оқу материалдарына қол жеткізіңіз.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="news" id="news">
+      <div class="container">
+        <div class="news__header">
+          <h2 class="section-title">Соңғы жаңалықтар</h2>
+          <a href="#" class="news__link">Барлық жаңалықтар &gt;</a>
+        </div>
+
+        <div class="news__grid">
+          <article class="news-card">
+            <div class="news-card__image">
+              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=80" alt="Студенттер" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Жаңалықтар</span>
+              <h3 class="news-card__title">Жаңа оқу жылы басталды: студенттерге арналған нұсқаулық</h3>
+              <p class="news-card__excerpt">
+                Порталды пайдалану бойынша толық нұсқаулық жарияланды. Барлық студенттер танысуды өтуі керек.
+              </p>
+              <time class="news-card__date" datetime="2024-06-12">12 маусым, 2024</time>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__image">
+              <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&q=80" alt="Семинар" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Іс-шаралар</span>
+              <h3 class="news-card__title">Ғылыми конференция: тіркелу мерзімі аяқталуда</h3>
+              <p class="news-card__excerpt">
+                Университет ғылыми конференциясына қатысу үшін соңғы тіркелу күні — 20 маусым.
+              </p>
+              <time class="news-card__date" datetime="2024-06-10">10 маусым, 2024</time>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__image">
+              <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" alt="Кітапхана" loading="lazy">
+            </div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Материалдар</span>
+              <h3 class="news-card__title">Электронды кітапханаға 500+ жаңа оқулық қосылды</h3>
+              <p class="news-card__excerpt">
+                Барлық факультеттер бойынша жаңа оқулықтар мен зерттеу материалдары қолжетімді болды.
+              </p>
+              <time class="news-card__date" datetime="2024-06-08">8 маусым, 2024</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--footer">
+            <span class="logo__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect width="32" height="32" rx="8" fill="#0066FF"/>
+                <path d="M8 22V10l8-4 8 4v12l-8 4-8-4z" stroke="#fff" stroke-width="1.5" fill="none"/>
+                <path d="M16 6v20M8 10l8 4 8-4" stroke="#fff" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <span class="logo__text">EduPortal</span>
+          </a>
+          <p class="footer__desc">
+            Студенттерге арналған заманауи бірыңғай оқу платформасы. Білім алу процесін
+            жеңілдету — біздің миссиямыз.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Пайдалы сілтемелер</h4>
+          <ul class="footer__links">
+            <li><a href="#schedule">Сабақ кестесі</a></li>
+            <li><a href="#assignments">Тапсырмалар</a></li>
+            <li><a href="#tests">Тесттер</a></li>
+            <li><a href="#materials">Материалдар</a></li>
+            <li><a href="#news">Жаңалықтар</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Байланыс</h4>
+          <ul class="footer__contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@eduportal.kz
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +7 (727) 123-45-67
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Алматы, Абай даңғылы 150
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__title">Әлеуметтік желілер</h4>
+          <div class="footer__social">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2024 EduPortal. Барлық құқықтар қорғалған.</p>
+        <div class="footer__legal">
+          <a href="#">Құпиялылық саясаты</a>
+          <a href="#">Пайдалану шарттары</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
